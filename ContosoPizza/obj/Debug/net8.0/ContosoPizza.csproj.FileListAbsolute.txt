@@ -68,3 +68,4 @@ C:\Users\hsml-\OneDrive\Documents\BYU\CSE 325 - .NET Software Development\Week01
 C:\Users\hsml-\OneDrive\Documents\BYU\CSE 325 - .NET Software Development\Week01\ContosoPizza\obj\Debug\net8.0\ContosoPizza.pdb
 C:\Users\hsml-\OneDrive\Documents\BYU\CSE 325 - .NET Software Development\Week01\ContosoPizza\obj\Debug\net8.0\ContosoPizza.genruntimeconfig.cache
 C:\Users\hsml-\OneDrive\Documents\BYU\CSE 325 - .NET Software Development\Week01\ContosoPizza\obj\Debug\net8.0\ref\ContosoPizza.dll
+C:\Users\hsml-\OneDrive\Documents\BYU\CSE 325 - .NET Software Development\Week01\ContosoPizza\obj\Debug\net8.0\ContosoPizza.sourcelink.json
